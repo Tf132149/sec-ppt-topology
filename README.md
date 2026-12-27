@@ -2,6 +2,18 @@
 
 把网络拓扑截图、PPT、PDF、手绘图或设备与链路清单，重绘成**可编辑的 16∶9 PowerPoint 拓扑图**。设备是原生方框加可编辑名称，连线是绑定到框边中点的连接符，不是把截图铺满整页。生成脚本只用 Python 3.9+ 标准库，不需要安装任何依赖。
 
+## 效果示例
+
+输入：一张等保测评宣传图里的拓扑截图（通信网络、区域边界、计算环境、管理中心四个分区）。
+
+![原图](examples/before-original.png)
+
+输出：纯文字方框＋分域彩谱风格重绘，设备名、分区、连线全部是 PowerPoint 原生可编辑对象；原图看不清的图标代称和终端数量标了星号待确认，没有自行补造。
+
+![重绘效果](examples/after-preview.png)
+
+可编辑成品 PPTX 在 [examples/after-editable.pptx](examples/after-editable.pptx)，下载后用 PowerPoint 或 WPS 打开，拖动设备时连线会跟随。
+
 ## 开源版不带图标，自己添加
 
 **本仓库不附带任何厂商图标。** 两种用法：

@@ -5,3 +5,4 @@ audit.json
 comparison.json
 topology.json
 resolved.json
+!examples/*.pptx
