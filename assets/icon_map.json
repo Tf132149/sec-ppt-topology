@@ -1,7 +1,7 @@
 {
-  "version": "oss-1",
+  "version": "oss-2",
   "language": "zh-CN",
-  "note": "开源版不附带任何厂商图标。把你有权使用的 PNG 图标放进 assets/icons/user/，文件名即图标名，例如 防火墙.png、核心交换机.png，无需登记即可按文件名匹配。也可以在 user_icons.icons 里登记映射。",
+  "note": "generic 为仓库附带的 94 个原创通用图标（assets/icons/generic/，文件名即图标名）；user_icons 为用户自备图标（assets/icons/user/，同样文件名即图标名、免登记）。不附带任何厂商图标。",
   "libraries": {
     "compact_label": {
       "label": "纯文字方框",
@@ -12,6 +12,20 @@
         "text"
       ],
       "type": "label"
+    },
+    "generic": {
+      "label": "通用图标＋框内名称",
+      "aliases": [
+        "通用图标",
+        "通用",
+        "默认图标",
+        "蓝色图标",
+        "generic"
+      ],
+      "type": "image",
+      "dir": "assets/icons/generic",
+      "ext": "png",
+      "icons": {}
     },
     "user_icons": {
       "label": "自备图标＋框内名称",
@@ -29,64 +43,128 @@
   },
   "aliases": {
     "internet": {
+      "generic": "互联网",
       "user_icons": "互联网"
     },
     "switch": {
+      "generic": "交换机",
       "user_icons": "交换机"
     },
     "core_switch": {
+      "generic": "核心交换机",
       "user_icons": "核心交换机"
     },
     "server": {
+      "generic": "服务器",
       "user_icons": "服务器"
     },
     "firewall": {
+      "generic": "防火墙",
       "user_icons": "防火墙"
     },
     "firewall_brick": {
-      "user_icons": "防火墙"
+      "generic": "防火墙砖墙",
+      "user_icons": "防火墙砖墙"
     },
     "ngfw": {
+      "generic": "下一代防火墙",
       "user_icons": "下一代防火墙"
     },
     "router": {
+      "generic": "路由器",
       "user_icons": "路由器"
     },
     "ap": {
+      "generic": "无线AP",
       "user_icons": "无线AP"
     },
     "database": {
-      "user_icons": "数据库"
+      "generic": "数据中心",
+      "user_icons": "数据中心"
     },
     "database_audit": {
+      "generic": "数据库审计",
       "user_icons": "数据库审计"
     },
     "ssl_vpn": {
+      "generic": "SSL_VPN",
       "user_icons": "SSL_VPN"
     },
     "waf": {
+      "generic": "WAF",
       "user_icons": "WAF"
     },
     "ips": {
+      "generic": "IPS_IDS",
       "user_icons": "IPS_IDS"
     },
     "ids": {
+      "generic": "IPS_IDS",
       "user_icons": "IPS_IDS"
     },
     "ddos": {
+      "generic": "抗DDoS",
       "user_icons": "抗DDoS"
     },
     "bastion": {
+      "generic": "堡垒机",
       "user_icons": "堡垒机"
     },
     "desktop": {
+      "generic": "台式机",
       "user_icons": "台式机"
     },
     "laptop": {
+      "generic": "笔记本",
       "user_icons": "笔记本"
     },
     "cloud": {
+      "generic": "云",
       "user_icons": "云"
+    },
+    "ztna": {
+      "generic": "零信任ZTNA",
+      "user_icons": "零信任ZTNA"
+    },
+    "dlp": {
+      "generic": "DLP",
+      "user_icons": "DLP"
+    },
+    "edr": {
+      "generic": "EDR",
+      "user_icons": "EDR"
+    },
+    "soc": {
+      "generic": "安全运营中心",
+      "user_icons": "安全运营中心"
+    },
+    "sandbox": {
+      "generic": "沙箱",
+      "user_icons": "沙箱"
+    },
+    "nac": {
+      "generic": "准入控制",
+      "user_icons": "准入控制"
+    },
+    "iam": {
+      "generic": "用户",
+      "user_icons": "用户"
+    },
+    "log_audit": {
+      "generic": "日志审计",
+      "user_icons": "日志审计"
+    },
+    "vuln_scan": {
+      "generic": "漏洞扫描",
+      "user_icons": "漏洞扫描"
+    },
+    "probe": {
+      "generic": "威胁探针",
+      "user_icons": "威胁探针"
+    },
+    "honeypot": {
+      "generic": "沙箱",
+      "user_icons": "沙箱"
     }
   }
 }
