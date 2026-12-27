@@ -1,0 +1,8 @@
+interface:
+  display_name: "网络拓扑图转 PPT"
+  short_description: "分两轮选择图标库和风格。所有设备带方框和名称，支持可编辑 PPT 与多页对比。"
+  default_prompt: "请用 $sec-ppt-topology 重绘上传的网络拓扑。先只问图标库，等待回答后再单独问风格。纯文字方框开箱即用；自备图标需先把 PNG 放进 assets/icons/user/，文件名即图标名，图标和名称放在同一方框内。"
+  icon_small: "assets/icon.svg"
+  icon_large: "assets/icon.svg"
+policy:
+  allow_implicit_invocation: true

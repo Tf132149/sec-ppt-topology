@@ -1,0 +1,96 @@
+{
+  "title": "互联网接入与云安全资源池拓扑示例",
+  "footer": "实线表示主链路，虚线表示旁路连接。",
+  "zones": [
+    {
+      "id": "edge",
+      "name": "互联网接入区",
+      "rect": [
+        0.42,
+        1.5,
+        7.14,
+        5.6
+      ]
+    },
+    {
+      "id": "core",
+      "name": "核心交换区",
+      "rect": [
+        7.95,
+        1.5,
+        3.52,
+        5.6
+      ]
+    },
+    {
+      "id": "cloud",
+      "name": "云安全资源池",
+      "rect": [
+        11.86,
+        1.5,
+        3.72,
+        5.6
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "isp",
+      "label": "Internet",
+      "icon": "internet",
+      "x": 1.99,
+      "y": 4.3,
+      "w": 2.35,
+      "h": 0.84
+    },
+    {
+      "id": "fw",
+      "label": "下一代防火墙",
+      "icon": "ngfw_wall_red",
+      "is_fw": true,
+      "x": 5.96,
+      "y": 4.3,
+      "w": 2.35,
+      "h": 0.84
+    },
+    {
+      "id": "core",
+      "label": "核心交换机",
+      "icon": "core_switch",
+      "x": 9.68,
+      "y": 4.3,
+      "w": 2.35,
+      "h": 0.84
+    },
+    {
+      "id": "soc",
+      "label": "态势感知",
+      "icon": "ngsoc",
+      "x": 13.75,
+      "y": 4.3,
+      "w": 2.35,
+      "h": 0.84
+    }
+  ],
+  "edges": [
+    {
+      "from": "isp",
+      "to": "fw",
+      "kind": "10g",
+      "label": "10 Gbps"
+    },
+    {
+      "from": "fw",
+      "to": "core",
+      "kind": "10g",
+      "label": "10 Gbps"
+    },
+    {
+      "from": "core",
+      "to": "soc",
+      "kind": "1g",
+      "dashed": true,
+      "label": "1 Gbps"
+    }
+  ]
+}

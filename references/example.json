@@ -1,0 +1,303 @@
+{
+  "title": "园区网络分区拓扑图",
+  "zones": [
+    {
+      "id": "entry",
+      "name": "网络出口区",
+      "rect": [
+        0.26,
+        0.83,
+        4.6,
+        3.44
+      ]
+    },
+    {
+      "id": "core",
+      "name": "核心交换区",
+      "rect": [
+        5.1,
+        0.83,
+        5.8,
+        3.44
+      ],
+      "is_core": true
+    },
+    {
+      "id": "monitor",
+      "name": "运维管理区",
+      "rect": [
+        11.14,
+        0.83,
+        4.6,
+        3.44
+      ]
+    },
+    {
+      "id": "business",
+      "name": "业务服务器区",
+      "rect": [
+        0.26,
+        4.62,
+        7.57,
+        3.83
+      ],
+      "caption_position": "bottom"
+    },
+    {
+      "id": "office",
+      "name": "办公接入区",
+      "rect": [
+        8.17,
+        4.62,
+        7.57,
+        3.83
+      ],
+      "caption_position": "bottom"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "isp",
+      "label": "互联网",
+      "x": 1.43,
+      "y": 2.63,
+      "icon": "互联网",
+      "h": 1.015,
+      "w": 1.5
+    },
+    {
+      "id": "fw",
+      "label": "出口防火墙",
+      "x": 3.63,
+      "y": 2.63,
+      "w": 1.66,
+      "role": "firewall",
+      "icon": "firewall_brick",
+      "h": 1.015
+    },
+    {
+      "id": "a",
+      "label": "核心交换机 A",
+      "x": 6.57,
+      "y": 2.63,
+      "w": 1.93,
+      "role": "core",
+      "icon": "core_switch",
+      "h": 1.015
+    },
+    {
+      "id": "b",
+      "label": "核心交换机 B",
+      "x": 9.43,
+      "y": 2.63,
+      "w": 1.93,
+      "role": "core",
+      "icon": "core_switch",
+      "h": 1.015
+    },
+    {
+      "id": "adm",
+      "label": "管理交换机",
+      "x": 12.22,
+      "y": 2.63,
+      "w": 1.54,
+      "icon": "switch",
+      "h": 1.015
+    },
+    {
+      "id": "audit",
+      "label": "日志审计",
+      "x": 14.6,
+      "y": 1.94,
+      "w": 1.52,
+      "icon": "数据库审计",
+      "h": 0.86
+    },
+    {
+      "id": "ops",
+      "label": "运维平台",
+      "x": 14.6,
+      "y": 3.4,
+      "w": 1.52,
+      "icon": "管理平台",
+      "h": 0.86
+    },
+    {
+      "id": "appfw",
+      "label": "业务防火墙",
+      "x": 6.57,
+      "y": 5.56,
+      "w": 1.77,
+      "role": "firewall",
+      "icon": "firewall_brick",
+      "h": 1.015
+    },
+    {
+      "id": "appsw",
+      "label": "业务交换机",
+      "x": 4.03,
+      "y": 5.56,
+      "w": 1.8,
+      "icon": "switch",
+      "h": 1.015
+    },
+    {
+      "id": "svc1",
+      "label": "门户系统",
+      "x": 1.56,
+      "y": 7.15,
+      "w": 1.67,
+      "icon": "server",
+      "h": 1.015
+    },
+    {
+      "id": "svc2",
+      "label": "应用系统",
+      "x": 4.03,
+      "y": 7.15,
+      "w": 1.67,
+      "icon": "server",
+      "h": 1.015
+    },
+    {
+      "id": "svc3",
+      "label": "数据库",
+      "x": 6.57,
+      "y": 7.15,
+      "w": 1.67,
+      "icon": "数据中心",
+      "h": 1.015
+    },
+    {
+      "id": "offw",
+      "label": "办公防火墙",
+      "x": 9.43,
+      "y": 5.56,
+      "w": 1.77,
+      "role": "firewall",
+      "icon": "firewall_brick",
+      "h": 1.015
+    },
+    {
+      "id": "acc",
+      "label": "接入交换机",
+      "x": 11.98,
+      "y": 5.56,
+      "w": 1.8,
+      "icon": "switch",
+      "h": 1.015
+    },
+    {
+      "id": "o1",
+      "label": "办公终端",
+      "x": 9.43,
+      "y": 7.15,
+      "w": 1.67,
+      "icon": "台式机",
+      "h": 1.015
+    },
+    {
+      "id": "o2",
+      "label": "会议终端",
+      "x": 11.98,
+      "y": 7.15,
+      "w": 1.67,
+      "icon": "笔记本",
+      "h": 1.015
+    },
+    {
+      "id": "o3",
+      "label": "无线 AP",
+      "x": 14.52,
+      "y": 7.15,
+      "w": 1.67,
+      "icon": "无线AP",
+      "h": 1.015
+    }
+  ],
+  "edges": [
+    [
+      "isp",
+      "fw"
+    ],
+    [
+      "fw",
+      "a"
+    ],
+    {
+      "from": "a",
+      "to": "b",
+      "width": 2.7
+    },
+    {
+      "from": "b",
+      "to": "adm",
+      "dashed": true
+    },
+    {
+      "from": "adm",
+      "to": "audit",
+      "from_side": "right",
+      "to_side": "left"
+    },
+    {
+      "from": "adm",
+      "to": "ops",
+      "from_side": "right",
+      "to_side": "left"
+    },
+    [
+      "a",
+      "appfw"
+    ],
+    [
+      "appfw",
+      "appsw"
+    ],
+    {
+      "from": "appsw",
+      "to": "svc1",
+      "from_side": "bottom",
+      "to_side": "top"
+    },
+    [
+      "appsw",
+      "svc2"
+    ],
+    {
+      "from": "appsw",
+      "to": "svc3",
+      "from_side": "bottom",
+      "to_side": "top"
+    },
+    [
+      "b",
+      "offw"
+    ],
+    [
+      "offw",
+      "acc"
+    ],
+    {
+      "from": "acc",
+      "to": "o1",
+      "from_side": "bottom",
+      "to_side": "top"
+    },
+    [
+      "acc",
+      "o2"
+    ],
+    {
+      "from": "acc",
+      "to": "o3",
+      "from_side": "bottom",
+      "to_side": "top"
+    }
+  ],
+  "line_key": [
+    "业务链路",
+    "管理链路"
+  ],
+  "footer": "示例网络，设备名称与连线均可在 PowerPoint 中编辑。"
+}

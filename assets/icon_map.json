@@ -1,0 +1,92 @@
+{
+  "version": "oss-1",
+  "language": "zh-CN",
+  "note": "开源版不附带任何厂商图标。把你有权使用的 PNG 图标放进 assets/icons/user/，文件名即图标名，例如 防火墙.png、核心交换机.png，无需登记即可按文件名匹配。也可以在 user_icons.icons 里登记映射。",
+  "libraries": {
+    "compact_label": {
+      "label": "纯文字方框",
+      "aliases": [
+        "纯文字",
+        "文字方框",
+        "纯标签",
+        "text"
+      ],
+      "type": "label"
+    },
+    "user_icons": {
+      "label": "自备图标＋框内名称",
+      "aliases": [
+        "自备图标",
+        "自己的图标",
+        "用户图标",
+        "custom"
+      ],
+      "type": "image",
+      "dir": "assets/icons/user",
+      "ext": "png",
+      "icons": {}
+    }
+  },
+  "aliases": {
+    "internet": {
+      "user_icons": "互联网"
+    },
+    "switch": {
+      "user_icons": "交换机"
+    },
+    "core_switch": {
+      "user_icons": "核心交换机"
+    },
+    "server": {
+      "user_icons": "服务器"
+    },
+    "firewall": {
+      "user_icons": "防火墙"
+    },
+    "firewall_brick": {
+      "user_icons": "防火墙"
+    },
+    "ngfw": {
+      "user_icons": "下一代防火墙"
+    },
+    "router": {
+      "user_icons": "路由器"
+    },
+    "ap": {
+      "user_icons": "无线AP"
+    },
+    "database": {
+      "user_icons": "数据库"
+    },
+    "database_audit": {
+      "user_icons": "数据库审计"
+    },
+    "ssl_vpn": {
+      "user_icons": "SSL_VPN"
+    },
+    "waf": {
+      "user_icons": "WAF"
+    },
+    "ips": {
+      "user_icons": "IPS_IDS"
+    },
+    "ids": {
+      "user_icons": "IPS_IDS"
+    },
+    "ddos": {
+      "user_icons": "抗DDoS"
+    },
+    "bastion": {
+      "user_icons": "堡垒机"
+    },
+    "desktop": {
+      "user_icons": "台式机"
+    },
+    "laptop": {
+      "user_icons": "笔记本"
+    },
+    "cloud": {
+      "user_icons": "云"
+    }
+  }
+}

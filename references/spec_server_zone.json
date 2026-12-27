@@ -1,0 +1,201 @@
+{
+  "title": "服务器区网络拓扑",
+  "zones": [
+    {
+      "id": "servers",
+      "name": "服务器区",
+      "rect": [
+        0.48,
+        1.04,
+        15.04,
+        7.38
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "his",
+      "label": "HIS",
+      "x": 2.25,
+      "y": 2.94,
+      "w": 1.58,
+      "h": 1.66,
+      "show_icon": true,
+      "icon": "server",
+      "font_size": 13
+    },
+    {
+      "id": "pacs",
+      "label": "PACS",
+      "x": 5.95,
+      "y": 2.94,
+      "w": 1.58,
+      "h": 1.66,
+      "show_icon": true,
+      "icon": "server",
+      "font_size": 13
+    },
+    {
+      "id": "lis",
+      "label": "LIS",
+      "x": 9.65,
+      "y": 2.94,
+      "w": 1.58,
+      "h": 1.66,
+      "show_icon": true,
+      "icon": "server",
+      "font_size": 13
+    },
+    {
+      "id": "nta",
+      "label": "NTA / UBA / IAR\nAPM / EAD / 日志",
+      "x": 13.55,
+      "y": 2.94,
+      "w": 2.55,
+      "h": 1.66,
+      "show_icon": true,
+      "icon": "ngsoc",
+      "font_size": 11.5
+    },
+    {
+      "id": "fw",
+      "label": "防火墙",
+      "x": 4.05,
+      "y": 6.6,
+      "w": 1.43,
+      "h": 1.66,
+      "show_icon": true,
+      "icon": "ngfw_wall_red",
+      "is_fw": true,
+      "font_size": 13
+    },
+    {
+      "id": "srv_sw",
+      "label": "服务器区交换机",
+      "x": 8.0,
+      "y": 6.6,
+      "w": 1.43,
+      "h": 1.66,
+      "show_icon": true,
+      "icon": "core_switch",
+      "font_size": 13
+    },
+    {
+      "id": "audit",
+      "label": "数据库审计",
+      "x": 11.95,
+      "y": 6.6,
+      "w": 1.43,
+      "h": 1.66,
+      "show_icon": true,
+      "icon": "database_audit",
+      "font_size": 13
+    }
+  ],
+  "edges": [
+    {
+      "from": "his",
+      "to": "srv_sw",
+      "kind": "main",
+      "points": [
+        [
+          2.25,
+          3.77
+        ],
+        [
+          2.25,
+          4.75
+        ],
+        [
+          8,
+          4.75
+        ],
+        [
+          8,
+          5.77
+        ]
+      ]
+    },
+    {
+      "from": "pacs",
+      "to": "srv_sw",
+      "kind": "main",
+      "points": [
+        [
+          5.95,
+          3.77
+        ],
+        [
+          5.95,
+          4.75
+        ],
+        [
+          8,
+          4.75
+        ],
+        [
+          8,
+          5.77
+        ]
+      ]
+    },
+    {
+      "from": "lis",
+      "to": "srv_sw",
+      "kind": "main",
+      "points": [
+        [
+          9.65,
+          3.77
+        ],
+        [
+          9.65,
+          4.75
+        ],
+        [
+          8,
+          4.75
+        ],
+        [
+          8,
+          5.77
+        ]
+      ]
+    },
+    {
+      "from": "nta",
+      "to": "srv_sw",
+      "kind": "main",
+      "points": [
+        [
+          13.55,
+          3.77
+        ],
+        [
+          13.55,
+          4.75
+        ],
+        [
+          8,
+          4.75
+        ],
+        [
+          8,
+          5.77
+        ]
+      ]
+    },
+    {
+      "from": "fw",
+      "to": "srv_sw",
+      "kind": "main"
+    },
+    {
+      "from": "srv_sw",
+      "to": "audit",
+      "kind": "main"
+    }
+  ],
+  "uncertainties": [],
+  "node_layout": "icon_above_label"
+}

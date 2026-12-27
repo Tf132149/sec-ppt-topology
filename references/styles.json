@@ -1,0 +1,153 @@
+{
+  "version": "6.0",
+  "styles": {
+    "navy_band": {
+      "name": "藏蓝通栏（方案交付）",
+      "bg": "#F2F5FB",
+      "title_color": "#0E3568",
+      "zone_bg": "#FFFFFF",
+      "zone_border": "#AFBFDC",
+      "card_fill": "#FFFFFF",
+      "card_border": "#40638B",
+      "card_text": "#102F4C",
+      "core_bg": "#E9F2FF",
+      "text": "#122F52",
+      "muted": "#4B6382",
+      "link_main": "#19599B",
+      "link_sub": "#177396",
+      "link_bypass": "#4B668B",
+      "firewall_fill": "#BF433C",
+      "firewall_border": "#A13E32",
+      "band": "#103971",
+      "accent": "#0562B9",
+      "text_boxes": {
+        "node": [
+          "#F8FBFF",
+          "#688CB9",
+          "#113A65"
+        ],
+        "firewall": [
+          "#FFF5F2",
+          "#B95A45",
+          "#963C24"
+        ],
+        "core": [
+          "#165397",
+          "#165397",
+          "#FFFFFF"
+        ]
+      }
+    },
+    "jade_space": {
+      "name": "松石留白（简洁汇报）",
+      "bg": "#E9F3F1",
+      "title_color": "#074940",
+      "zone_bg": "#FFFFFF",
+      "zone_border": "#B4D3C9",
+      "card_fill": "#FFFFFF",
+      "card_border": "#137967",
+      "card_text": "#103E37",
+      "core_bg": "#E0F5EE",
+      "text": "#123C38",
+      "muted": "#426A64",
+      "link_main": "#148579",
+      "link_sub": "#0F787E",
+      "link_bypass": "#35867D",
+      "firewall_fill": "#AC4628",
+      "firewall_border": "#9C4815",
+      "band": "#08665A",
+      "accent": "#13A594",
+      "text_boxes": {
+        "node": [
+          "#F7FDFC",
+          "#479A90",
+          "#0D4945"
+        ],
+        "firewall": [
+          "#FFF6EF",
+          "#D47D50",
+          "#984325"
+        ],
+        "core": [
+          "#086C61",
+          "#086C61",
+          "#FFFFFF"
+        ]
+      }
+    },
+    "amber_night": {
+      "name": "琥珀夜景（深色投屏）",
+      "bg": "#101826",
+      "title_color": "#FFE3AC",
+      "zone_bg": "#1C2A3D",
+      "zone_border": "#445672",
+      "card_fill": "#22354B",
+      "card_border": "#7087A1",
+      "card_text": "#F7F9FF",
+      "core_bg": "#243853",
+      "text": "#F8FAFE",
+      "muted": "#B9C8DB",
+      "link_main": "#74D7E6",
+      "link_sub": "#79D7E8",
+      "link_bypass": "#F4BA64",
+      "firewall_fill": "#C54942",
+      "firewall_border": "#882F2C",
+      "band": "#F6C674",
+      "accent": "#F2AD48",
+      "text_boxes": {
+        "node": [
+          "#24394F",
+          "#75C2CF",
+          "#F3FAFF"
+        ],
+        "firewall": [
+          "#49342C",
+          "#EBB36E",
+          "#FFE1B5"
+        ],
+        "core": [
+          "#F5C06D",
+          "#F5C06D",
+          "#162334"
+        ]
+      }
+    },
+    "zone_spectrum": {
+      "name": "分域彩谱（多域架构）",
+      "bg": "#FFFFFF",
+      "title_color": "#18294A",
+      "zone_bg": "#F4F5FE",
+      "zone_border": "#CCD0EC",
+      "card_fill": "#FFFFFF",
+      "card_border": "#7F8AB0",
+      "card_text": "#242F53",
+      "core_bg": "#E5EAFF",
+      "text": "#182C49",
+      "muted": "#4C5E79",
+      "link_main": "#345681",
+      "link_sub": "#3D628A",
+      "link_bypass": "#646892",
+      "firewall_fill": "#C0413A",
+      "firewall_border": "#932C26",
+      "band": "#483E9D",
+      "accent": "#6052B6",
+      "text_boxes": {
+        "node": [
+          "#FFFFFF",
+          "#8498BE",
+          "#263E67"
+        ],
+        "firewall": [
+          "#FFF7F6",
+          "#C46464",
+          "#96384B"
+        ],
+        "core": [
+          "#4555A2",
+          "#4555A2",
+          "#FFFFFF"
+        ]
+      }
+    }
+  }
+}
