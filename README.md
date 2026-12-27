@@ -38,7 +38,9 @@
 
 ## 安装
 
-克隆到你的 Agent 技能目录（以 Claude Code 为例，其他支持 Skill 的工具同理）：
+**下载 ZIP 安装包**：[sec-ppt-topology-v1.0.0.zip](dist/sec-ppt-topology-v1.0.0.zip)（约 2.4 MB），解压后把 `sec-ppt-topology` 文件夹放进你的 Agent 技能目录（Claude Code 为 `~/.claude/skills/`），或直接运行里面的脚本。Release 页也有同版说明。
+
+也可以克隆到你的 Agent 技能目录（以 Claude Code 为例，其他支持 Skill 的工具同理）：
 
 ```bash
 git clone https://github.com/Tf132149/sec-ppt-topology.git ~/.claude/skills/sec-ppt-topology
