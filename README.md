@@ -10,13 +10,17 @@
 
 输出：纯文字方框＋分域彩谱风格重绘，设备名、分区、连线全部是 PowerPoint 原生可编辑对象；原图看不清的图标代称和终端数量标了星号待确认，没有自行补造。
 
-![重绘效果](examples/after-preview.png)
+纯文字方框版：
+
+![纯文字方框效果](examples/after-preview.png)
 
 可编辑成品 PPTX 在 [examples/after-editable.pptx](examples/after-editable.pptx)，下载后用 PowerPoint 或 WPS 打开，拖动设备时连线会跟随。
 
-同一示例换成附带的通用图标库（藏蓝通栏风格）的效果：
+同一张原图换成附带的通用图标库（分域彩谱风格）的效果：
 
 ![通用图标效果](examples/generic-icon-preview.png)
+
+通用图标版可编辑成品在 [examples/after-generic-icons.pptx](examples/after-generic-icons.pptx)。
 
 ## 图标库：附带通用图标，也可自己添加
 
